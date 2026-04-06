@@ -2,48 +2,307 @@
     ViewData["Title"] = "Qualidade";
 }
 
-<div class="container mt-5">
+<div class="container mt-5 mb-5">
 
+    <!-- Título -->
     <div class="text-center mb-5">
-        <h1 class="display-4">Qualidade de Software</h1>
-        <p class="lead">Garantindo entregas seguras, confiáveis e com foco no usuário.</p>
+        <h1 class="display-5 fw-semibold">Qualidade de Software Orientada a Resultados</h1>
+        <p class="text-muted mb-2">
+            Garantindo entregas confiáveis, automação contínua e excelência no ciclo de desenvolvimento.
+        </p>
+        <p class="lead">
+            Qualidade integrada desde o início, com foco em previsibilidade, segurança e valor para o usuário.
+        </p>
     </div>
 
-    <div class="row">
+    <!-- Perfil Profissional -->
+    <div class="card shadow-sm mb-5 border-0">
+        <div class="card-body p-4">
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center mb-3 mb-md-0">
+                    <img src="~/images/ivaneide-profile.png"
+                         class="img-fluid shadow"
+                         style="max-width: 160px; border-radius: 50%; border: 3px solid #0d6efd;"
+                         alt="Ivaneide Pires Monteiro do Nascimento" />
+                </div>
 
+                <div class="col-md-9">
+                    <h3 class="mb-1 fw-bold text-dark">
+                        Ivaneide Pires Monteiro do Nascimento
+                    </h3>
+
+                    <p class="mb-2 text-primary fw-semibold">
+                        QA Engineer | Qualidade de Software | Automação de Testes | DevOps
+                    </p>
+
+                    <p class="text-muted mb-0">
+                        QA Engineer especializada em qualidade de software com foco em automação de testes,
+                        validação de fluxos críticos e integração contínua (CI/CD). Atuação orientada à
+                        prevenção de falhas, melhoria contínua e garantia de entregas seguras e escaláveis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="row">
         <div class="col-md-4">
-            <div class="card shadow-sm mb-4">
+            <div class="card shadow-sm mb-4 h-100">
                 <div class="card-body">
                     <h5 class="card-title">🔍 Validação QA</h5>
                     <p class="card-text">
-                        Testes funcionais, validação de fluxo e verificação de comportamento da aplicação.
+                        Execução de testes funcionais e validação de fluxos críticos, garantindo que a aplicação
+                        atenda ao comportamento esperado e entregue valor ao usuário.
                     </p>
                 </div>
             </div>
         </div>
 
         <div class="col-md-4">
-            <div class="card shadow-sm mb-4">
+            <div class="card shadow-sm mb-4 h-100">
                 <div class="card-body">
                     <h5 class="card-title">⚙️ Boas Práticas</h5>
                     <p class="card-text">
-                        Uso de Git, controle de versões, Pull Requests e validação antes de merge.
+                        Uso de Git, controle de versões, Pull Requests e validação antes do merge,
+                        alinhados às boas práticas de desenvolvimento colaborativo.
                     </p>
                 </div>
             </div>
         </div>
 
         <div class="col-md-4">
-            <div class="card shadow-sm mb-4">
+            <div class="card shadow-sm mb-4 h-100">
                 <div class="card-body">
                     <h5 class="card-title">🚀 Visão DevOps</h5>
                     <p class="card-text">
-                        Qualidade integrada ao ciclo de desenvolvimento, garantindo entregas contínuas.
+                        Qualidade integrada ao ciclo de desenvolvimento com build, automação de testes
+                        e preparação para CI/CD.
                     </p>
                 </div>
             </div>
         </div>
-
     </div>
+
+    <!-- Visão QA / DevOps -->
+    <div class="card shadow-sm mt-4 border-0">
+        <div class="card-body p-4">
+            <h3 class="mb-3">Visão QA / DevOps</h3>
+
+            <p>
+                Este projeto foi desenvolvido aplicando práticas modernas de Qualidade de Software e cultura DevOps,
+                demonstrando integração entre desenvolvimento, testes e entrega contínua.
+            </p>
+
+            <ul class="mt-3">
+                <li>
+                    <strong>✔ Integridade do código:</strong>
+                    validação do projeto por meio de build .NET sem erros de compilação,
+                    garantindo estabilidade da aplicação.
+                </li>
+
+                <li>
+                    <strong>✔ Ambiente consistente:</strong>
+                    restauração de dependências com <code>dotnet restore</code>,
+                    assegurando execução previsível em qualquer ambiente.
+                </li>
+
+                <li>
+                    <strong>✔ Automação de testes:</strong>
+                    implementação de testes E2E com Cypress, validando navegação,
+                    conteúdo e comportamento da aplicação.
+                </li>
+
+                <li>
+                    <strong>✔ Pipeline ready:</strong>
+                    estrutura preparada para CI/CD com GitHub Actions,
+                    permitindo validação automática a cada alteração.
+                </li>
+
+                <li>
+                    <strong>✔ Qualidade contínua:</strong>
+                    abordagem preventiva com validação antes do merge,
+                    reduzindo riscos e aumentando confiabilidade.
+                </li>
+            </ul>
+
+            <p class="mt-3 mb-0">
+                Essa abordagem demonstra uma atuação de QA estratégica, onde qualidade não é etapa final,
+                mas parte contínua do ciclo de desenvolvimento, contribuindo diretamente para a estabilidade,
+                escalabilidade e valor do produto.
+            </p>
+        </div>
+    </div>
+
+    <!-- Processo QA -->
+    <div class="card shadow-sm mt-5 border-0">
+        <div class="card-body p-4">
+            <h3 class="mb-4">📋 Framework de Qualidade - Preparação de Testes End-to-End</h3>
+
+            <div class="accordion" id="qaAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            🚀 1. Início do Projeto
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Compreensão do escopo inicial, alinhamento com stakeholders e entendimento do objetivo do produto.
+                            Definição de ambientes, ferramentas e estratégia de qualidade desde o início.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            📖 2. Análise da Documentação
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Leitura e interpretação das histórias de usuário, critérios de aceitação e regras de negócio.
+                            Identificação de lacunas, ambiguidades e riscos antes da implementação.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            🧠 3. Estratégia de Testes
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Definição dos tipos de testes: funcionais, regressão, integração e E2E.
+                            Priorização baseada em risco e impacto no negócio.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            🧪 4. Criação de Cenários e Casos de Teste
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Estruturação de cenários de teste (CEN) e casos de teste (CT), cobrindo fluxos positivos,
+                            negativos e exceções.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            ⚙️ 5. Preparação do Ambiente
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Configuração do ambiente de testes, dados necessários e integração com ferramentas.
+                            Garantia de ambiente estável e previsível para execução.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSix">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                            🤖 6. Automação de Testes
+                        </button>
+                    </h2>
+                    <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Implementação de testes automatizados com Cypress, validando fluxos críticos
+                            e garantindo regressão contínua.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSeven">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                            🔄 7. Integração com CI/CD
+                        </button>
+                    </h2>
+                    <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Integração dos testes ao pipeline (GitHub Actions), garantindo execução automática
+                            a cada push ou pull request.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingEight">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                            📊 8. Monitoramento e Qualidade Contínua
+                        </button>
+                    </h2>
+                    <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#qaAccordion">
+                        <div class="accordion-body">
+                            Acompanhamento dos resultados dos testes, análise de falhas, melhoria contínua
+                            e evolução da qualidade do produto.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Contato / Interação -->
+    <div class="card shadow-sm mt-5 border-0">
+        <div class="card-body p-4">
+            <h3 class="mb-3">💬 Fale comigo</h3>
+
+            <p class="text-muted mb-4">
+                Quer trocar uma ideia sobre QA, automação, DevOps ou oportunidades?
+                Deixe sua mensagem abaixo.
+            </p>
+
+            <form>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Nome</label>
+                        <input type="text" class="form-control" placeholder="Seu nome" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="seu@email.com" />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mensagem</label>
+                    <textarea class="form-control" rows="4" placeholder="Escreva sua mensagem, dúvida ou proposta..."></textarea>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <small class="text-muted">
+                        🔒 Seus dados não serão compartilhados.
+                    </small>
+
+                    <button type="submit" class="btn btn-primary">
+                        🚀 Enviar mensagem
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <hr />
+
+    <p class="text-center text-muted mt-4">
+        Projeto desenvolvido como demonstração prática de QA Sênior, integrando testes automatizados,
+        validação contínua e pipeline DevOps.
+    </p>
 
 </div>

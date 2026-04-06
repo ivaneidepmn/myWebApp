@@ -1,0 +1,44 @@
+name: QA Pipeline - ASP.NET + Cypress
+
+on:
+  push:
+    branches:
+      - main
+      - feature-devops-home-page
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Restore .NET
+        run: dotnet restore
+
+      - name: Build .NET
+        run: dotnet build --no-restore
+
+      - name: Instalar dependências Node
+        run: npm install
+
+      - name: Rodar testes Cypress
+        uses: cypress-io/github-action@v6
+        with:
+          start: dotnet run --urls=http://localhost:5277
+          wait-on: 'http://localhost:5277'
+          wait-on-timeout: 120
