@@ -2,3 +2,20 @@ bin/
 obj/
 .vs/
 .vscode/
+# Node
+node_modules/
+npm-debug.log*
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Build
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
